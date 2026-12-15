@@ -1,0 +1,29 @@
+# memory-sea 挂载配置（DSH bundle patch）
+# dataDir 留空则使用 DSH 默认数据目录；建议显式指定。
+- insert:
+    - id: memory-sea
+      name: 'memory-sea-plugin'
+      config:
+        storage:
+          backend: auto
+          dataDir: ''
+        identity:
+          mode: static
+          personaId: default
+          namespace: auto
+        inject:
+          mode: pre-step
+          autoRecall: on-demand
+          budgetChars: 800
+          maxItems: 4
+        prompt:
+          enabled: true
+        turnReminder:
+          enabled: true
+          contextCharsThreshold: 2000
+          maxTurnsWithoutCommit: 3
+        threadLine:
+          enabled: true
+          minEvents: 5
+          topN: 3
+          maxAgeDays: 3650

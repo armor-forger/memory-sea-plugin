@@ -1,0 +1,12 @@
+node_modules/
+*.db
+*.db-wal
+*.db-shm
+*.log
+data/
+hub-data/
+terminals.json
+audit.jsonl
+.DS_Store
+coverage/
+tmp/

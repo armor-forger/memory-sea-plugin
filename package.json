@@ -1,0 +1,37 @@
+{
+  "name": "memory-sea-plugin",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "memory-sea: single-machine long-term memory plugin for DSH (L1/L2/L3/L4, 4 tools, auto-recall, fold, optional embedding).",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "scripts",
+    "cordis.patch.yml",
+    "hub",
+    "locale/*.json",
+    "README.md",
+    "VERSION.md",
+    "COMPARISON.md",
+    "schema.sql",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.3.0-rc.2 <0.4.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "*",
+    "@deepseek-ai/schemastery": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
